@@ -99,3 +99,9 @@ build/
 
 .DS_Store
 *.swp
+
+# Supabase local metadata
+supabase/.temp/
+
+# Temporary editor artifact
+src/routes/_authenticated/commerce.promotions.redemptions.tsx.tmp.20520.89dbbe5c9d29
